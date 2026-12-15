@@ -1,6 +1,6 @@
-# RECIPE — jesomi-buddy
+# Jesomi Buddy
 
-Standalone Herdr mod: a Jesomi companion buddy (overlay card + sidebar strip mode).
+Jesomi Buddy — a desktop-companion mod for the Herdr app. A little Jesomi (제소미) keeps you company in your workspace: rotating idle lines, click to pet, and right-click (or the palette command *Rename Jesomi companion*) to rename.
 
 ## Layout
 
