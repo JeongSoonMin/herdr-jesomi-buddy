@@ -1,6 +1,6 @@
 # Jesomi Buddy
 
-Jesomi Buddy — a desktop-companion mod for the Herdr app. A little Jesomi (제소미) keeps you company in your workspace: rotating idle lines, click to pet, and right-click (or the palette command *Rename Jesomi companion*) to rename.
+A little Jesomi (제소미) who keeps you company in your Herdr workspace: she shows rotating idle lines, can be clicked to pet, and can be renamed from her right-click menu or the command palette (*Rename Jesomi companion*).
 
 ## Layout
 
