@@ -2,7 +2,7 @@
 
 ![Jesomi Buddy sidebar strip mode](preview.png)
 
-Jesomi Buddy — a desktop-companion mod for the Herdr app. A little Jesomi (제소미) keeps you company in your workspace: rotating idle lines, click to pet, and right-click (or the palette command *Rename Jesomi companion*) to rename.
+Jesomi Buddy — a desktop-companion mod for the Herdr app. A little Jesomi (제소미) keeps you company in your workspace: her sprite, status line and pulsing dot react live to your agents (confused when one needs help, waving when one finishes, strolling while one works, napping when idle), with rotating idle lines, click-to-pet, and right-click (or the palette command *Rename Jesomi companion*) to rename.
 
 ## Variants
 
@@ -22,7 +22,7 @@ Pass `strip: true` to render a compact horizontal strip — avatar, name, status
 
 ## Interaction
 
-- **Click** — pet Jesomi (focuses the linked agent when the mount passes a target)
+- **Click** — pet Jesomi (cycles her idle lines); when an agent is `blocked` / `done` / `working` (priority in that order), the click focuses the first agent of that group instead
 - **Right-click** or palette command *Rename Jesomi companion* — rename (opens the 320×184 overlay from `mod.json`)
 - The card, strip and rail variants render inside layout mounts; the overlay itself is only used for renaming
 
@@ -31,5 +31,5 @@ Pass `strip: true` to render a compact horizontal strip — avatar, name, status
 Copy `mods/jesomi-buddy/` into your Herdr mods directory (`~/.config/herdr-app/mods/`). Herdr hot-reloads installed mods without a restart. Verify with:
 
 ```sh
-herdr check ~/.config/herdr-app/mods/jesomi-buddy
+herdr-app check ~/.config/herdr-app/mods/jesomi-buddy
 ```
