@@ -1,6 +1,8 @@
 # herdr-jesomi-buddy
 
-![Jesomi Buddy sidebar strip mode](preview.png)
+![Jesomi Buddy intro card](preview.png)
+
+*The image above is the intro card — headline, feature pills and a live screenshot — and the preview the Herdr gallery shows.*
 
 Jesomi Buddy — a desktop-companion mod for the Herdr app. A little Jesomi (제소미) keeps you company in your workspace: her sprite, status line and pulsing dot react live to your agents (confused when one needs help, waving when one finishes, strolling while one works, napping when idle), with rotating idle lines, click-to-pet, and right-click (or the palette command *Rename Jesomi companion*) to rename.
 
